@@ -1,0 +1,1 @@
+[Факты](https://github.com/decenterindex/AndreyKovalev/wiki/Senses-Top/Facts/)
