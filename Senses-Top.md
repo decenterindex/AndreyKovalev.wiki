@@ -3,13 +3,13 @@
 
 ***
 
-[**Аналитика**](https://github.com/decenterindex/AndreyKovalev/wiki/Senses-Top:Analytics/)
+[**Аналитика** - _(0001)_](https://github.com/decenterindex/AndreyKovalev/wiki/Senses-Top:Analytics/)
 
 Аналитика бизнесмена Андрея Ковалева
 
 ***
 
-[**Советы**](https://github.com/decenterindex/AndreyKovalev/wiki/Senses-Top:Advices/)
+[**Советы** - (_0010)_](https://github.com/decenterindex/AndreyKovalev/wiki/Senses-Top:Advices/)
 
 Советы бизнесмена Андрея Ковалева
 
