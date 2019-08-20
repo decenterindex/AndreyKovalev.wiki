@@ -3,7 +3,7 @@
 ***
 ### Рабочая онтологическая плоскость сервиса FILMFLOWS
 
-Сервис “**FILMFLOWS**” – [FILMFLOWS - киностудия на Блокчейне](https://github.com/Altgas-io/wiki/wiki/ALTGAS:-FILMFLOWS-Service)
+Сервис “**ALSEARCH**” – [Продукт ALSEARCH](https://github.com/Altgas-io/wiki/wiki/ALSEARCH)
 
 **GONT1**: [PL1](https://github.com/Altgas-io/GONT1/tree/master/PL1) (_**Плоскость Оракула**_)
 
@@ -15,29 +15,7 @@ _**Владелец плоскости**_: Hakomoto
 
 ***
 
-***
 
-### Тестовая онтологическая плоскость контента для сервиса продажи визиток
-
-Сервис “**Jigsaw on BlockChain**” – децентрализованный обмен визитками
-
-_**Формат полей**_:
-
-**GONT1**: [ONTO-2](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Jigsaw-on-BlockChain) (_**Описание**_)
-
-_**Владелец плоскости**_: Hakomoto
-
-***
-
-***
-
-### Тестовая онтологическая плоскость контента для сервиса "Театр"
-
-Сервис “**Theatre**” – децентрализованный портал про театральное искусство
-
-**GONT1**: [ONTO-3](https://github.com/Altgas-io/wiki/wiki/ALTGAS-ONTO-Ontologies-Theatre)
-
-***
 
 ### Децентрализованные словари для поиска
 
