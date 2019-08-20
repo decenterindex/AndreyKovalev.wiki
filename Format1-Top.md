@@ -14,7 +14,7 @@ _**Формат полей**_: 10|0000|0000|00000000|0000|00000|0000|0
 _**Владелец плоскости**_: Hakomoto
 
 ***
-[FORMAT-1](https://user-images.githubusercontent.com/53531658/63363305-0a703e80-c37c-11e9-82c6-d166bccaf7e7.png)
+[**FORMAT-1**](https://user-images.githubusercontent.com/53531658/63363305-0a703e80-c37c-11e9-82c6-d166bccaf7e7.png)
 
 ![FORMAT-1](https://user-images.githubusercontent.com/53531658/63363305-0a703e80-c37c-11e9-82c6-d166bccaf7e7.png)
 ***
