@@ -5,7 +5,7 @@
 
 Сервис “**ALSEARCH**” – [Продукт ALSEARCH](https://github.com/Altgas-io/wiki/wiki/ALSEARCH)
 
-**GONT1**: [PL1](https://github.com/Altgas-io/GONT1/tree/master/PL1) (_**Плоскость Оракула**_)
+**GONT1**: [PL3](https://github.com/Altgas-io/GONT1/tree/master/PL1) (_**Плоскость Оракула GONT1**_)
 
 _**Формат полей**_: 10|0000|0000|00000000|0000|00000|0000|0
 
