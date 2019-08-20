@@ -1,4 +1,4 @@
-### Уровни аналитики / Локация
+### Уровни аналитики / Локация: 
 
 [**Страна** - _(0001)_](https://github.com/decenterindex/AndreyKovalev/wiki/Senses-Top:Analytics:Country/)
 
