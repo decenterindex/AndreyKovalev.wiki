@@ -31,7 +31,7 @@ _**Владелец плоскости**_: Hakomoto
 
 [GONT1 - ALTGAS Oracle](https://github.com/Altgas-io/GONT1)
 
-- _**Хранилище с разбивкой по плоскостям (PL)**_
+\- _**Хранилище с разбивкой по плоскостям (PL)**_
 
 2. [ALTGAS Foundation Whitepaper](https://github.com/Altgas-io/wiki/wiki/ALTGAS-Foundation-Whitepaper-Russian)
 
