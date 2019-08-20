@@ -14,8 +14,10 @@ _**Формат полей**_: 10|00000|00000|00000|00000|000000|000|0
 _**Владелец плоскости**_: Hakomoto
 
 ***
+[FORMAT-1](https://user-images.githubusercontent.com/53531658/63363305-0a703e80-c37c-11e9-82c6-d166bccaf7e7.png)
 
-
+![FORMAT-1](https://user-images.githubusercontent.com/53531658/63363305-0a703e80-c37c-11e9-82c6-d166bccaf7e7.png)
+***
 
 ### Децентрализованные словари для поиска
 
